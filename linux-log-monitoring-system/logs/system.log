@@ -1,0 +1,25 @@
+2026-05-24 10:15:23 INFO System boot completed successfully
+2026-05-24 10:16:01 INFO User admin logged in successfully from 
+192.168.1.10
+2026-05-24 10:18:45 WARNING Disk usage reached 75%
+2026-05-24 10:20:12 ERROR Failed to connect to database server
+2026-05-24 10:22:33 INFO Backup process started
+2026-05-24 10:25:41 ERROR Backup process failed due to permission denied
+2026-05-24 10:28:50 WARNING CPU usage crossed 80%
+2026-05-24 10:30:11 INFO User john logged in successfully from 
+192.168.1.12
+2026-05-24 10:35:44 ERROR Failed login attempt for user root from 
+192.168.1.50
+2026-05-24 10:36:10 ERROR Failed login attempt for user root from 
+192.168.1.50
+2026-05-24 10:36:35 ERROR Failed login attempt for user root from 
+192.168.1.50
+2026-05-24 10:40:00 WARNING Memory usage reached 70%
+2026-05-24 10:42:21 INFO Service nginx restarted successfully
+2026-05-24 10:45:33 ERROR Failed login attempt for user admin from 
+192.168.1.60
+2026-05-24 10:46:01 INFO User admin logged in successfully from 
+192.168.1.10
+2026-05-24 10:50:22 CRITICAL System temperature too high
+2026-05-24 10:55:09 INFO Scheduled maintenance completed
+2026-05-24 11:00:00 ERROR Application crashed unexpectedly

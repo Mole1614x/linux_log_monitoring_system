@@ -1,0 +1,35 @@
+========================================
+       Linux Log Monitoring Report      
+========================================
+Report Generated At: 2026-05-30 12:46:31
+
+Log Summary
+----------------------------------------
+Total Log Entries       : 25
+INFO Logs               : 7
+WARNING Logs            : 3
+ERROR Logs              : 7
+CRITICAL Logs           : 1
+
+Login Activity
+----------------------------------------
+Successful Logins       : 3
+Failed Login Attempts   : 4
+
+Suspicious IP Analysis
+----------------------------------------
+No suspicious IP found
+
+Error Logs
+----------------------------------------
+2026-05-24 10:20:12 ERROR Failed to connect to database server
+2026-05-24 10:25:41 ERROR Backup process failed due to permission denied
+2026-05-24 10:35:44 ERROR Failed login attempt for user root from
+2026-05-24 10:36:10 ERROR Failed login attempt for user root from
+2026-05-24 10:36:35 ERROR Failed login attempt for user root from
+2026-05-24 10:45:33 ERROR Failed login attempt for user admin from
+2026-05-24 11:00:00 ERROR Application crashed unexpectedly
+
+Final Status
+----------------------------------------
+System Status: Critical issue found. Immediate attention required.
